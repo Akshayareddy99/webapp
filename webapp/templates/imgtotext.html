@@ -1,0 +1,13 @@
+<html>
+    <body>
+        <h1>Image to text using Blip model</h1>
+        <from method="POST" enctype="multipart/form-data">
+            <input type="file" name="image">
+            <button type="submit">upload text and get caption</button>
+        </from>
+        {% if caption}
+             <h1>Generated caption</h1>
+             <p> {{caption}}</p>
+        {% endif %}
+    </body>
+</html>
